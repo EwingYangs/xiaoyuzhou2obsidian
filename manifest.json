@@ -1,7 +1,7 @@
 {
 	"id": "xiaoyuzhou2obsidian",
 	"name": "Xiaoyuzhou Sync",
-	"version": "1.0.7",
+	"version": "1.0.8",
 	"minAppVersion": "0.15.0",
 	"description": "同步小宇宙（播客、收听单集、收藏评论、笔记、逐字稿、AI 总结）到 Obsidian Vault",
 	"author": "自律小嘉同学",
