@@ -67,8 +67,8 @@ See the [User Guide](./USER_GUIDE.md) for the full list of settings.
 
 ## Free quota & license code
 
-- **100 listened episodes** free trial — all features available, no signup required
-- After 100 synced episodes, enter a **license code** in settings to keep syncing
+- **10 listened episodes** free trial — all features available, no signup required
+- After 10 synced episodes, enter a **license code** in settings to keep syncing
 - License codes are available via the "Buy license" entry in settings or the [website](https://xiaoyuzhou.2obsidian.com), bound per device
 
 ## Acceptable use

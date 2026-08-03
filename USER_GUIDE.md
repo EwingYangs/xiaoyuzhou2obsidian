@@ -202,7 +202,7 @@ Xiaoyuzhou/
 
 ## 六、购买授权码
 
-插件提供 **免费体验 100 篇收听单集**，达到限额后需要在设置页填入授权码继续同步。
+插件提供 **免费体验 10 篇收听单集**，达到限额后需要在设置页填入授权码继续同步。
 
 购买地址：[https://xiaoyuzhou.2obsidian.com](https://xiaoyuzhou.2obsidian.com)
 
