@@ -58,9 +58,9 @@ English · [简体中文](./README.md) · [Website xiaoyuzhou.2obsidian.com](htt
 
 After enabling, go to **Settings → Xiaoyuzhou Sync**:
 
-1. Click "Log in to Xiaoyuzhou", sign in inside the popup, then click "Extract Token"
+1. Click "Log in to Xiaoyuzhou", enter your phone number → complete the human verification → agree to the terms → enter the SMS code to log in
 2. Configure the root folder and the sync intervals for each content type
-3. Turn on "Scheduled auto-sync" for background incremental syncing
+3. Turn on "Scheduled auto-sync" for background incremental syncing (by default only content added after login is synced; enable "Sync historical data" to backfill your history)
 4. For transcript AI summaries, enable "AI summary" and fill in an OpenAI-compatible API Key / Base URL / model
 
 See the [User Guide](./USER_GUIDE.md) for the full list of settings.
